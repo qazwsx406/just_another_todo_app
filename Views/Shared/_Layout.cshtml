@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - todo_app</title>
+    @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    @* <link rel="stylesheet" href="~/todo_app.styles.css" asp-append-version="true" /> *@
+</head>
+<body class="bg-stone-100">
+    <header>
+        <nav class="flex h-20 bg-emerald-900 px-5 md:px-5 lg:px-64">
+            <div class="flex items-center gap-4 text-stone-100">
+                <a class="mb-1 text-xl font-semibold" asp-area="" asp-controller="Home" asp-action="Index">todo_app</a>
+                <a class="" asp-area="" asp-controller="Home" asp-action="Index">My Tasks</a>
+                <a class="" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+            </div>
+        </nav>
+    </header>
+    <div class="bg-stone-100">
+        <main role="main" class="h-screen py-10 md:px-16 lg:px-64 lg:py-16">
+            @RenderBody()
+        </main>
+    </div>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
